@@ -450,3 +450,5 @@ The seed list included several names I could not confirm as real BO2 *PS3 SPRX* 
 
 - Discord server: https://discord.gg/kxjXMva2NG
 - Discord: unosdoppleganger
+
+Contributors: Saber (Muse) — contributor
